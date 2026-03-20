@@ -108,5 +108,18 @@ if (Senha == 12345) {
     console.log("Acesso liberado ao sistema.")
 
 }
-    */
-   
+ git   
+// Ex. 2 Intermediário
+function calcularDesconto() {
+    let valor = parseFloat(prompt("Digite o valor da compra:"));
+
+    if (valor > 100) {
+        let desconto = valor * 0.10;
+        let valorFinal = valor - desconto;
+        alert("Valor com desconto: R$ " + valorFinal.toFixed(2));
+    } else {
+        alert("Valor sem desconto: R$ " + valor.toFixed(2));
+    }
+}
+
+*/
