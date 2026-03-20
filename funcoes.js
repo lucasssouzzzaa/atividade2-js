@@ -237,7 +237,7 @@ let texto = "Olá mundo!";
 let novoTexto = texto.replace("mundo", "cliente");
 console.log(novoTexto);
 
-*/
+
 
 
 // SPOILER.............
@@ -250,3 +250,6 @@ if(saudacao == "Bom dia") {
 } else {
     textoP.textContent = "SEXTOUUUUU";
 }
+
+
+*/
